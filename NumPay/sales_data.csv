@@ -1,0 +1,11 @@
+,OrderID,Product,Category,Price,Quantity,City
+0,1,Shirt,Clothes,2000,2,Lahore
+1,2,Shoes,Footwear,5000,1,Karachi
+2,3,Shirt,Clothes,2200,3,Lahore
+3,4,Watch,Accessories,7000,1,Islamabad
+4,5,Shoes,Footwear,5200,2,Karachi
+5,6,Watch,Accessories,6800,1,Lahore
+6,7,Bag,Accessories,3000,5,Karachi
+7,8,T-shirt,Clothes,1500,4,Islamabad
+8,9,Cap,Accessories,800,6,Lahore
+9,10,Sneakers,Footwear,6000,2,Karachi
